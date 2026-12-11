@@ -16,7 +16,7 @@
 ### 🚀 Sobre mim
 
 - 💻 Desenvolvedor full-stack construindo sistemas web e mobile, de **APIs Laravel** a front-ends **React/Next.js** e apps **Flutter/React Native**.
-- 🏢 Estagiário de TI na **Alucom Soluções Tecnológicas**, onde migrei um sistema legado de urna eletrônica do Flutter 1.x para 3.x e otimizo queries SQL no sistema de estoque.
+- 🏢 Estagiário de TI na **Alucom Soluções Tecnológicas**, atuando full-stack: manutenção e evolução dos sistemas no back-end, melhoria de interfaces no front-end e desenvolvimento mobile — do sistema de urna eletrônica ao jogo **Missão Cidade Limpa**, feito para uma apresentação escolar da empresa.
 - 🎓 Estudante de **Ciência da Computação na Unifor** (5º semestre) e bolsista **FUNCAP**, desenvolvendo o **SciWrite**, app com auxílio de IA para escrita científica.
 - 🔬 Pesquisador em **proteção de dados no treinamento de modelos de IA** — pré-processamento, privacidade diferencial e RAG relacionados à LGPD (32º Encontro de Iniciação à Pesquisa da Unifor).
 - 🧪 Foco em regras de negócio bem modeladas, testes automatizados e produtos que pessoas de verdade conseguem usar.
@@ -59,7 +59,7 @@
 ### 💼 Experiência
 
 **Estagiário de TI — Alucom Soluções Tecnológicas** (ago/2026 – atual, Fortaleza)
-Desenvolvimento full-stack em PHP/Laravel e React, mobile em Flutter/Dart e banco de dados relacional. Destaques: migração completa de um sistema legado de urna eletrônica do Flutter 1.x para 3.x, com motor de leitura/armazenamento local via CSV; otimização de queries SQL e mapeamento de relacionamentos no sistema de estoque; refatoração de componentes React e correção de bugs de estado e UI.
+Desenvolvimento full-stack: manutenção e evolução dos sistemas no back-end (PHP/Laravel), melhoria de interfaces no front-end (React) e desenvolvimento mobile (Flutter/Dart), além de banco de dados relacional. Destaques: migração completa do sistema de urna eletrônica do Flutter 1.x para 3.x, com motor de leitura/armazenamento local via CSV; jogo **Missão Cidade Limpa**, desenvolvido para uma apresentação escolar da empresa; otimização de queries SQL e mapeamento de relacionamentos no sistema de estoque; refatoração de componentes React e correção de bugs de estado e UI.
 
 **Bolsista FUNCAP — Governo do Estado do Ceará** (out/2025 – atual, remoto)
 Desenvolvimento do SciWrite, aplicação em React e Next.js com auxílio de IA para ajudar estudantes a escrever suas primeiras pesquisas e artigos científicos: componentes reutilizáveis, páginas e fluxos de navegação, perfis dinâmicos de professores e conteúdos institucionais, com versionamento colaborativo via Git/GitHub (pull requests, revisão de código e resolução de conflitos).
