@@ -77,7 +77,3 @@ Desenvolvimento do SciWrite, aplicação em React e Next.js com auxílio de IA p
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ccarvalho-jp&theme=tokyonight&hide_border=true" alt="GitHub streak">
 </p>
-
-<p align="center">
-  <img src="game.gif" alt="Space shooter das minhas contribuições no GitHub">
-</p>
