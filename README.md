@@ -50,7 +50,7 @@
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [**Job Pipeline Tracker**](https://github.com/ccarvalho-jp/job-pipeline-tracker) | Job application tracker born from 150+ real applications: Kanban pipeline, resume versions, follow-up and stale alerts, metrics — [live demo](https://job-pipeline-tracker.vercel.app) | Next.js · TypeScript · PostgreSQL/Prisma |
+| [**Job Pipeline Tracker**](https://github.com/ccarvalho-jp/job-pipeline-tracker) | Job application tracker born from 150+ real applications: Kanban pipeline, resume versions, follow-up and stale alerts, metrics | Next.js · TypeScript · PostgreSQL/Prisma |
 | [**SciWrite**](https://github.com/ccarvalho-jp/sciwrite) | AI-assisted academic writing assistant: 7 fixed sections, suggestions only with user confirmation, ABNT references, and version history | Next.js · TypeScript · PostgreSQL/Prisma |
 | [**EstoquePro**](https://github.com/ccarvalho-jp/estoquepro) | Inventory management for small businesses: immutable stock movements with reversals, low-stock alerts, safe CSV export, and 129 tests | Laravel 12 · React 19 · MySQL 8 |
 | [**Gastô**](https://github.com/ccarvalho-jp/gasto) | Personal expense tracking: idempotent statement imports, automatic categorization, budgets with alerts, Open Finance-ready | React Native/Expo · Laravel 12 · MySQL 8 |
